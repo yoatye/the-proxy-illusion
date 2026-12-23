@@ -2,7 +2,7 @@
 
 > **Core Thesis:** What everyone calls "AI" is just statistical math that still runs when a goal or ground truth isn't defined—so instead of returning `null`, it optimizes unverified guesswork into a "valid" output. **"Proxy"** is the soap engineers wash their hands with once they hit Enter; **"Illusion"** is the fog that hides the failure behind an un-nameable ghost.
 
-![De-Anthropomorphized Vocabulary](./lexicon-poster.png)
+![De-Anthropomorphized Vocabulary](./lexicon-poster.jog)
 
 ## Repository Planes
 * **[`PAPER.md`](./PAPER.md)** — The complete mechanical breakdown of the Zero-Null Probability Engine (ZNPE) and accountability laundering.
